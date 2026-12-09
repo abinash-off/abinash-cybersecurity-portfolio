@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="title desc">
+  <title id="title">Threat intelligence indicators illustration</title>
+  <desc id="desc">A searchable indicator list with type, source, and confidence fields.</desc>
+  <rect width="800" height="380" fill="#10171c"/>
+  <rect x="74" y="42" width="652" height="296" rx="12" fill="#131e24" stroke="#34464e"/>
+  <text x="104" y="80" fill="#71dfbd" font-family="monospace" font-size="12" letter-spacing="2">INDICATOR REVIEW</text>
+  <rect x="104" y="98" width="592" height="39" rx="6" fill="#0e161b" stroke="#34464e"/>
+  <circle cx="123" cy="117" r="6" fill="none" stroke="#8da3a0" stroke-width="2"/><path d="M127 121l6 6" stroke="#8da3a0" stroke-width="2"/>
+  <text x="145" y="121" fill="#718687" font-family="Arial,sans-serif" font-size="12">Filter indicators by type or source</text>
+  <text x="112" y="164" fill="#84999a" font-family="Arial,sans-serif" font-size="10">TYPE</text><text x="263" y="164" fill="#84999a" font-family="Arial,sans-serif" font-size="10">INDICATOR</text><text x="497" y="164" fill="#84999a" font-family="Arial,sans-serif" font-size="10">SOURCE</text><text x="608" y="164" fill="#84999a" font-family="Arial,sans-serif" font-size="10">CONFIDENCE</text>
+  <path d="M104 174h592M104 222h592M104 270h592M104 318h592" stroke="#2c3a40"/>
+  <rect x="110" y="187" width="76" height="24" rx="5" fill="#193a32"/><text x="127" y="203" fill="#71dfbd" font-family="Arial,sans-serif" font-size="11">IP</text><text x="263" y="203" fill="#d1dcda" font-family="monospace" font-size="12">IPv4 indicator</text><text x="497" y="203" fill="#a6b7b5" font-family="Arial,sans-serif" font-size="12">Manual</text><rect x="608" y="193" width="64" height="8" rx="4" fill="#2b3b40"/><rect x="608" y="193" width="43" height="8" rx="4" fill="#71dfbd"/>
+  <rect x="110" y="235" width="76" height="24" rx="5" fill="#193a32"/><text x="124" y="251" fill="#71dfbd" font-family="Arial,sans-serif" font-size="11">DOMAIN</text><text x="263" y="251" fill="#d1dcda" font-family="monospace" font-size="12">Domain indicator</text><text x="497" y="251" fill="#a6b7b5" font-family="Arial,sans-serif" font-size="12">Feed</text><rect x="608" y="241" width="64" height="8" rx="4" fill="#2b3b40"/><rect x="608" y="241" width="52" height="8" rx="4" fill="#71dfbd"/>
+  <rect x="110" y="283" width="76" height="24" rx="5" fill="#193a32"/><text x="131" y="299" fill="#71dfbd" font-family="Arial,sans-serif" font-size="11">HASH</text><text x="263" y="299" fill="#d1dcda" font-family="monospace" font-size="12">File hash indicator</text><text x="497" y="299" fill="#a6b7b5" font-family="Arial,sans-serif" font-size="12">Manual</text><rect x="608" y="289" width="64" height="8" rx="4" fill="#2b3b40"/><rect x="608" y="289" width="34" height="8" rx="4" fill="#71dfbd"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="title desc">
+  <title id="title">Anomaly detection chart illustration</title>
+  <desc id="desc">A numeric observation chart with a highlighted outlier and score panel.</desc>
+  <rect width="800" height="380" fill="#10171c"/>
+  <rect x="74" y="42" width="652" height="296" rx="12" fill="#131e24" stroke="#34464e"/>
+  <text x="104" y="80" fill="#71dfbd" font-family="monospace" font-size="12" letter-spacing="2">ANOMALY REVIEW</text>
+  <rect x="104" y="101" width="420" height="210" rx="8" fill="#182229" stroke="#34464e"/>
+  <path d="M140 270h345M140 230h345M140 190h345M140 150h345" stroke="#2c3a40" stroke-width="1"/><path d="M140 280v-150" stroke="#46635b"/>
+  <path d="M160 239l43-20 43 9 43-33 43 14 43-12 43 22 43-27" fill="none" stroke="#71dfbd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#71dfbd"><circle cx="160" cy="239" r="5"/><circle cx="203" cy="219" r="5"/><circle cx="246" cy="228" r="5"/><circle cx="289" cy="195" r="5"/><circle cx="332" cy="209" r="5"/><circle cx="375" cy="197" r="5"/><circle cx="418" cy="219" r="5"/><circle cx="461" cy="192" r="5"/></g>
+  <circle cx="289" cy="195" r="12" fill="none" stroke="#e3aa73" stroke-width="2"/>
+  <rect x="548" y="101" width="148" height="210" rx="8" fill="#18252a" stroke="#34464e"/><text x="570" y="134" fill="#9eb2b0" font-family="Arial,sans-serif" font-size="11">MODEL OUTPUT</text>
+  <circle cx="622" cy="190" r="32" fill="#193a32" stroke="#71dfbd" stroke-width="2"/><path d="M622 190l19-17" stroke="#71dfbd" stroke-width="3" stroke-linecap="round"/><circle cx="622" cy="190" r="4" fill="#71dfbd"/>
+  <text x="582" y="247" fill="#d1dcda" font-family="Arial,sans-serif" font-size="13">Observation</text><text x="583" y="271" fill="#e3aa73" font-family="Arial,sans-serif" font-size="12">Review score</text>
+  <rect x="582" y="283" width="80" height="7" rx="3.5" fill="#2b3b40"/><rect x="582" y="283" width="46" height="7" rx="3.5" fill="#e3aa73"/>
+</svg>

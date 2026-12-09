@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="title desc">
+  <title id="title">Digital forensics case workspace illustration</title>
+  <desc id="desc">A case panel with evidence records, integrity hashes, and audit events.</desc>
+  <rect width="800" height="380" fill="#10171c"/>
+  <rect x="74" y="42" width="652" height="296" rx="12" fill="#131e24" stroke="#34464e"/>
+  <text x="105" y="82" fill="#71dfbd" font-family="monospace" font-size="12" letter-spacing="2">CASE WORKSPACE</text>
+  <rect x="104" y="103" width="400" height="206" rx="8" fill="#182229" stroke="#34464e"/>
+  <text x="126" y="132" fill="#9eb2b0" font-family="Arial,sans-serif" font-size="11">EVIDENCE REGISTER</text>
+  <path d="M124 147h360M124 197h360M124 247h360" stroke="#2c3a40"/>
+  <rect x="127" y="163" width="24" height="24" rx="5" fill="#193a32"/><path d="M134 169h10v12h-10zM136 166h6" fill="none" stroke="#71dfbd" stroke-width="1.5"/>
+  <text x="166" y="174" fill="#d1dcda" font-family="Arial,sans-serif" font-size="13">Evidence record</text><text x="166" y="188" fill="#84999a" font-family="monospace" font-size="10">SHA-256 recorded</text>
+  <rect x="127" y="213" width="24" height="24" rx="5" fill="#193a32"/><path d="M134 219h10v12h-10zM136 216h6" fill="none" stroke="#71dfbd" stroke-width="1.5"/>
+  <text x="166" y="224" fill="#d1dcda" font-family="Arial,sans-serif" font-size="13">Evidence record</text><text x="166" y="238" fill="#84999a" font-family="monospace" font-size="10">Case-linked metadata</text>
+  <rect x="530" y="103" width="166" height="96" rx="8" fill="#18252a" stroke="#34464e"/>
+  <circle cx="613" cy="143" r="21" fill="#193a32" stroke="#71dfbd"/><path d="M603 143l7 7 14-16" fill="none" stroke="#71dfbd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="565" y="181" fill="#9eb2b0" font-family="Arial,sans-serif" font-size="11">INTEGRITY HASH</text>
+  <rect x="530" y="213" width="166" height="96" rx="8" fill="#18252a" stroke="#34464e"/>
+  <path d="M553 241h115M553 254h93M553 267h103M553 280h76" stroke="#46635b" stroke-width="4" stroke-linecap="round"/><circle cx="555" cy="228" r="4" fill="#71dfbd"/>
+</svg>
